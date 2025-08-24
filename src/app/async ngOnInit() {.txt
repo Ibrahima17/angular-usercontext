@@ -1,0 +1,4 @@
+async ngOnInit() {
+  // ...
+  this.theme.set(this.theme.get());
+}

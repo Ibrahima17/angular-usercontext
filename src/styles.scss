@@ -1,0 +1,82 @@
+/* You can add global styles to this file, and also import other style files */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:Verdana, Geneva, Tahoma, sans-serif
+}
+
+:root {
+  --bg: #fff;
+  --text: #222;
+  --input-bg: #fff;
+  --input-border: #ccc;
+  --input-placeholder: #888;
+  --card-bg: #fff;
+}
+
+body[data-theme='dark'] {
+  --bg: #181818;
+  --text: #eee;
+  --input-bg: #23232b;
+  --input-border: #444;
+  --input-placeholder: #aaa;
+  --card-bg: #23232b;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  transition: background 0.2s, color 0.2s;
+}
+
+/* Form container (ex: .login-box, .register-box, .card, etc.) */
+form, .card, .login-box, .register-box {
+  background: var(--card-bg);
+  color: var(--text);
+  border-radius: 10px;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.08);
+  padding: 2rem;
+  transition: background 0.2s, color 0.2s;
+}
+
+/* Inputs, textarea, select */
+input, textarea, select {
+  color: var(--text);
+  background: var(--input-bg);
+  border: 1px solid var(--input-border);
+  border-radius: 6px;
+  padding: 10px;
+  margin-bottom: 12px;
+  font-size: 1em;
+  transition: background 0.2s, color 0.2s, border 0.2s;
+}
+
+input::placeholder, textarea::placeholder {
+  color: var(--input-placeholder);
+  opacity: 1;
+}
+
+label {
+  color: var(--text);
+  font-weight: 500;
+  margin-bottom: 6px;
+  display: block;
+}
+
+button {
+  color: #fff;
+  background: #007bff;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 24px;
+  font-size: 1em;
+  cursor: pointer;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #0056b3;
+}

@@ -1,0 +1,111 @@
+.header {
+  background: #1e1e2f;
+  color: #fff;
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+
+  .header-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .logo {
+    a {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: #fff;
+      text-decoration: none;
+      transition: color 0.3s ease;
+
+      &:hover {
+        color: #ff6f61;
+      }
+    }
+  }
+
+  .nav-links {
+    ul {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+
+      li {
+        display: flex;
+        align-items: center;
+
+        a {
+          color: #fff;
+          text-decoration: none;
+          font-size: 1rem;
+          transition: color 0.3s ease;
+
+          &:hover {
+            color: #ff6f61;
+          }
+        }
+      }
+    }
+
+    button {
+      padding: 6px 16px;
+      border-radius: 8px;
+      border: none;
+      background: #007bff;
+      color: #fff;
+      font-size: 1.2em;
+      cursor: pointer;
+      transition: background 0.2s;
+      margin-left: 0;
+
+      &:hover {
+        background: #0056b3;
+      }
+    }
+  }
+}
+
+.user-pill {
+  display: flex;
+  align-items: center;
+}
+
+.avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  margin-right: 8px;
+}
+
+.role {
+  font-size: 0.85em;
+  color: #888;
+  margin-left: 8px;
+}
+
+:root {
+  --bg: #fff;
+  --text: #222;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  transition: background 0.2s, color 0.2s;
+}
+
+body[data-theme='dark'] {
+  --bg: #181818;
+  --text: #eee;
+}
+
+input, textarea, select {
+  color: var(--text);
+  background: var(--bg);
+  // ...
+}

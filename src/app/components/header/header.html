@@ -1,0 +1,31 @@
+<header class="header">
+    <div class="header-content">
+        <div class="logo">
+            <a href="/">Angular</a>
+        </div>
+        <nav class="nav-links">
+            <ul>
+                <li><a routerLink="/home" routerLinkActive="active">Home</a></li>
+                <li><a routerLink="/about" routerLinkActive="active">About</a></li>
+
+                <ng-container *ngIf="!isAuthenticated; else authed">
+                    <li><a routerLink="/register" routerLinkActive="active">Register</a></li>
+                    <li><a routerLink="/login" routerLinkActive="active">Login</a></li>
+                    <li><button (click)="theme.set('dark')">🌙</button></li>
+                    <li><button (click)="theme.set('light')">☀️</button></li>
+                </ng-container>
+
+                <ng-template #authed>
+                    <li><a routerLink="/profile" routerLinkActive="active">Profile</a></li>
+                    <li class="user-pill" *ngIf="(user$ | async) as u">
+                        <img *ngIf="u.avatarUrl" [src]="u.avatarUrl" alt="avatar" class="avatar" />
+                        <span>{{ u.name || 'User' }}</span>
+                        <span *ngIf="u.role" class="role">{{ u.role }}</span>
+                    </li>
+                    <li><a (click)="logout()">Logout</a></li>
+                </ng-template>
+
+            </ul>
+        </nav>
+    </div>
+</header>
